@@ -5,7 +5,7 @@ namespace Dynamic\ImageUpload;
 use SilverStripe\AssetAdmin\Forms\UploadField;
 use SilverStripe\Core\Convert;
 use SilverStripe\Core\Injector\Injector;
-use SilverStripe\ORM\SS_List;
+use SilverStripe\Model\List\SS_List;
 
 /**
  * Class ImageUploadField
@@ -34,12 +34,12 @@ class ImageUploadField extends UploadField
     /**
      * ImageUploadField constructor.
      * @param string $name
-     * @param null $title
+     * @param string|null $title
      * @param SS_List|null $items
      */
-    public function __construct($name, $title = null, SS_List $items = null)
+    public function __construct($name, $title = null, ?SS_List $items = null)
     {
-        parent::__construct($name, $title);
+        parent::__construct($name, $title, $items);
 
         // set the max upload size
         $maxUpload = $this->config()->get('max_upload');
