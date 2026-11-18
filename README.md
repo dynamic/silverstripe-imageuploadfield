@@ -11,11 +11,15 @@ SilverStripe UploadField pre-configured for Image uploads. Allows max file size 
 
 ## Requirements
 
-* [silverstripe/silverstripe-framework](https://github.com/silverstripe/silverstripe-framework) ^4.0
+| Version | Branch | Silverstripe CMS | PHP |
+|---|---|---|---|
+| 4.x | `4` | 6 (`silverstripe/framework` ^6, `silverstripe/asset-admin` ^3) | ^8.3 |
+| 3.x | `3` | 5 (`silverstripe/framework` ^5) | ^8.1 |
+| 2.x | `2` | 4 | |
 
 ## Installation
 
-`composer require dynamic/imageuploadfield ^2.0`
+`composer require dynamic/imageuploadfield ^4.0`
 
 ## Documentation
 

@@ -1,5 +1,21 @@
 # Change Log
 
+## 4.0.0 (unreleased)
+
+Silverstripe CMS 6. Same class name and config as 3.x.
+
+- Requires PHP ^8.3, `silverstripe/framework` ^6 and `silverstripe/asset-admin` ^3. The field extends the asset admin
+  `UploadField`, which earlier versions used without declaring it.
+- The constructor's `$items` argument is passed on to `UploadField`. Earlier versions dropped it.
+- The tests run on PHPUnit 11 (`silverstripe/recipe-testing` ^4). The two config tests that were skipped run again,
+  and a new test covers the `$items` argument.
+- CI runs on GitHub Actions (`silverstripe/gha-ci`).
+- The config example in the docs uses the full class name.
+
+## 3.x
+
+Silverstripe CMS 5 (`silverstripe/framework` ^5), on branch `3`.
+
 ## [2.0.0](https://github.com/dynamic/silverstripe-imageuploadfield/tree/2.0.0) (2019-08-12)
 [Full Changelog](https://github.com/dynamic/silverstripe-imageuploadfield/compare/1.0.0...2.0.0)
 

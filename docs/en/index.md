@@ -10,7 +10,7 @@ What it does:
 
 You can overwrite the `AllowedMaxFileSize` value in config.yml:
 
-	ImageUploadField:
+	Dynamic\ImageUpload\ImageUploadField:
 		max_upload: 512000
 		
 
